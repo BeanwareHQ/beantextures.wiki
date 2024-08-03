@@ -150,7 +150,13 @@ And lastly, select the correct node that you want to use:
 
 ![Beantextures connector node selection](assets/beantextures-node-selection.png)
 
-Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up the node controls:
+
+Now, you should be able to see all your defined node controls under the view3D sidebar (hit `n` to display).
+
+![Beantextures node controls](assets/beantextures-sidebar-view.png)
+
+
+For quicker access, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up the node controls:
 
 ![Beantextures node controls](assets/beantextures-list-node-controls.png)
 
@@ -162,7 +168,9 @@ https://github.com/user-attachments/assets/e671fd72-ab05-4f86-99e0-18e0d62864cf
 
 
 
-
 You can also switch the **Display Mode** to pie which does exactly what it says:
 
 ![Beantextures node controls](assets/beantextures-pie-node-controls.png)
+
+> [!NOTE]
+> Properties listed under the pop-ups may have limited manipulation abilities, therefore you can't do things like adding/deleting/editing its driver, clearing its keyframes, etc. You can use the sidebar for that.
