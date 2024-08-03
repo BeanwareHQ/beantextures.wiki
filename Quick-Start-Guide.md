@@ -68,7 +68,7 @@ Image to be shown when your set index is out of the range (between the **Min** a
 Also output the alpha channel, for images with alpha channel. If you're using the sample images, tick this on.
 
 ### Min and Max Range
-The index soft limit[^1] for the generated node group. For now, keep it as-is.
+The index soft limit for the generated node group. For now, keep it as-is.
 
 
 </details>
@@ -155,12 +155,3 @@ Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up
 You can also switch the **Display Mode** to pie which does exactly what it says:
 
 ![Beantextures node controls](assets/beantextures-pie-node-controls.png)
-
-
-
-
-
-
-
-[^1]: Means you cannot go below the **Min** and over the **Max** by dragging your mouse. Typing the number manually, however, will still work.
-
