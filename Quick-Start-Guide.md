@@ -153,7 +153,10 @@ Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up
 ![Beantextures node controls](assets/beantextures-list-node-controls.png)
 
 
-https://github.com/user-attachments/assets/38db8269-aa31-47b1-ae58-f3462eb62e1a
+
+
+https://github.com/user-attachments/assets/e671fd72-ab05-4f86-99e0-18e0d62864cf
+
 
 
 
