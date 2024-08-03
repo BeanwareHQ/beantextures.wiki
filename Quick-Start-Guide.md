@@ -61,7 +61,7 @@ After adding the node group, you can then select the proper node group on the **
 ![Picking a target node group](assets/beantextures-target-node-group.png)
 ### Fallback Image
 
-Image to be shown when your set index is out of the range (between the **Min** and **Max** property below) or does not correspond to any image. It is not required, but you can add it if you want. By default, the node group will have black as the fallback image.
+Image to be shown when your set index is out of the range (between the **Min** and **Max** property below) or does not correspond to any image. It is not required, but you can add one if you want. By default, the node group will have black as the fallback image.
 
 ### Output Alpha
 
@@ -96,9 +96,7 @@ After you're done, you should have many link items. The automatic importer will 
 
 ## Extra Settings
 
-If you use the example images provided above:
-- Tick the **Output Alpha** option.
-- For the **Min** and **Max** properties, set it to 1 and 6, respectively.
+If you use the example images provided above, set the **Min** and **Max** properties to 1 and 6, respectively.
 
 If you don't use the example images, modify those settings as your need.
 
