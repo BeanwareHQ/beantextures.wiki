@@ -152,6 +152,11 @@ Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up
 
 ![Beantextures node controls](assets/beantextures-list-node-controls.png)
 
+
+https://github.com/user-attachments/assets/0a77d7cb-9877-42c5-8528-1096ecce3be2
+
+
+
 You can also switch the **Display Mode** to pie which does exactly what it says:
 
 ![Beantextures node controls](assets/beantextures-pie-node-controls.png)
