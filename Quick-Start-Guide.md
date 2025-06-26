@@ -65,7 +65,7 @@ Image to be shown when your set index is out of the range (between the **Min** a
 
 ### Output Alpha
 
-Also output the alpha channel, for images with alpha channel. If you're using the sample images, tick this on.
+Also output the alpha channel, for images with alpha channel. If your images have transparency (like PNGs with cutout faces), tick this on.
 
 ### Min and Max Range
 The index soft limit for the generated node group. For now, keep it as-is.
@@ -133,6 +133,7 @@ Rename the node (using the `Inspector` panel from Beantextures or the `Node` pan
 
 
 # Adding Value Controls to Bones
+This step lets you control which image shows up—using bones. It’s basically adding sliders with menus to switch the textures right inside pose mode.
 
 Add a single bone and enter pose mode. Select that bone and go to the Bone properties at the properties panel. Scroll down and find the **Beantextures Connector** panel.
 
