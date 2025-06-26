@@ -148,6 +148,7 @@ Click on the gear icon. You should see a material selection pop-up. Select the m
 ![Beantextures node controls](assets/beantextures-material-selection.png)
 
 And lastly, select the correct node that you want to use:
+
 ![Beantextures connector node selection](assets/beantextures-node-selection.png)
 
 Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up the node controls:
