@@ -144,8 +144,10 @@ Add a connector item by hitting the `+` button. You can then rename the connecto
 
 ## Connecting to Node
 
-Click on the gear icon. You should see a material selection pop-up. Select the material where the Beantextures node resides.
+Click on the gear icon. You should see a material selection pop-up. Select the material where the Beantextures node resides:
+![Beantextures node controls](assets/beantextures-material-selection.png)
 
+And lastly, select the correct node that you want to use:
 ![Beantextures connector node selection](assets/beantextures-node-selection.png)
 
 Now, you can press `ctrl`+`g` (in pose mode) while selecting the bone to open up the node controls:
