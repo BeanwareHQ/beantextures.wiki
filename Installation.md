@@ -1,4 +1,4 @@
-As of now, you can get the add-on from [my Gumroad](https://daringcuteseal.gumroad.com/l/beantextures) or through the [releases page](https://github.com/BeanwareHQ/beantextures/releases/).
+Get the add-on from the [releases page](https://github.com/BeanwareHQ/beantextures/releases/).
 
 Download the `beantextures-<VERSION>.zip` file. Then, fire up Blender and open the **preferences** (Edit > Preferences). Navigate to the **Add-Ons** tab, then install the zip file.
 
