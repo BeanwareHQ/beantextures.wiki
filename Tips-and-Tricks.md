@@ -16,3 +16,11 @@ Which is similar to [this switcher node add-on](https://superhivemarket.com/prod
 You can make use of this feature to combine multiple Beantextures nodes together, like so:
 
 ![image](https://github.com/user-attachments/assets/289f85cd-b40c-42fb-9767-c980065c6037)
+
+
+# Leveraging Drivers!
+Don't stop at sliders! You can combine Beantextures with traditional driver-based approaches too to create various kinds of rig controls, for instance:
+
+https://github.com/user-attachments/assets/3e5ca0b6-d784-45be-9be4-bac00abe34be
+
+
