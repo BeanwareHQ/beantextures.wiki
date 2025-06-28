@@ -11,7 +11,7 @@ then Beantextures will simply add an empty color socket. This can be used for sw
 
 https://github.com/user-attachments/assets/cb3271eb-a515-4538-b49d-9c853e1e712d
 
-Which is similar to [this switcher node add-on](https://superhivemarket.com/products/node-switcher), just that Beantextures only support "hard-switching".
+Which is similar to [this switcher node add-on](https://superhivemarket.com/products/node-switcher), just that Beantextures only supports "hard-switching".
 
 You can make use of this feature to combine multiple Beantextures nodes together, like so:
 
