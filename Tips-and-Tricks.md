@@ -26,4 +26,4 @@ https://github.com/user-attachments/assets/3e5ca0b6-d784-45be-9be4-bac00abe34be
 # Baking Drivers (for Render Farms)
 Render Farms often don't allow drivers as they can potentially be harmful. Therefore, if you use Beantextures (especially the enum linking), you may want to bake your keyframes first. You can use tools, such as [this add-on by Crownie](https://github.com/esteakacrownie/Blender-Convert-Drivers-to-Keyframes-Addon).
 
-The problem with the add-on above is that it is not optimized for Beantextures specifically. Every Enum properties map linearly with the integer it's driving, so copying each frame is overkill—copying f-curve is all that's needed. I may add an extra utility for this in the future.
+The problem with the add-on above is that it is not optimized for Beantextures specifically. Every Enum properties maps linearly with the integer it's driving, so copying each frame is overkill—copying f-curve is all that's needed. I may add an extra utility for this in the future.
