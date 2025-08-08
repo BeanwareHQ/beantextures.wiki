@@ -5,7 +5,7 @@ Tip: the table of content is at the wiki sidebar.
 
 # Install the Add-on
 
-Refer to the [installation guide](/Installation).
+Refer to the [installation guide](https://github.com/BeanwareHQ/beantextures/wiki/Installation).
 
 # The Node Group Generator
 ## Making the Object
