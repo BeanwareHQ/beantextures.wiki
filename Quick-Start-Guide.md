@@ -108,7 +108,7 @@ The **Generate Node Tree** operator can be found under the Configurations panel.
 
 ![Beantextures generate node tree operator](assets/beantextures-generate-op.png)
 
-Before generating the node tree, Beantextures will check your configuration for errors and warn you. If there are no errors found, you can safely continue and hit "OK".
+Before generating the node tree, Beantextures will check your configuration for errors and warn you. If there are no errors found, you can safely continue and hit "OK". Otherwise, please address the issues mentioned.
 
 ![Beantextures generate node tree operator](assets/beantextures-generate-ok.png)
 
