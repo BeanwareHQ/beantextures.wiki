@@ -83,16 +83,20 @@ Navigate to the Links panel located under the Configurations panel. You will see
 
 ![Beantextures link items](assets/beantextures-links.png)
 
-If you use the automatic importing feature, continue by selecting all the images needed on the file picker. In the sidebar, you can also add a prefix or suffix their link names.
+If you use the automatic importing feature, continue by selecting all the images needed on the file picker. In the sidebar, you can also tweak the image settings (interpolation, projection, extension) and add a prefix/suffix to the link names.
 
 ![Importing images as links](assets/beantextures-image-import.png)
 
-After you're done, you should have many link items. The automatic importer will sort the links by the name of the images and name the links with your image names (without the trailing extension) by default. You can rename the links to whatever you want.
+After you're done, you should have many new link items. The automatic importer will sort the links by the name of the images and name the links with your image names (without the trailing extension) by default. You can rename the links to whatever you want.
 
 ![Beantexture Links items](assets/beantextures-link-items.png)
 
 #### Bind to
 **Bind to** is the option used by our current linking type, the simple integer linking. It tells the node group which index corresponds to which image. The importer would have automatically assigned indices to each of your images so you often don't have to fiddle with them manually.
+
+#### Interpolation, Projection, Extension
+**Interpolation**, **projection**, and **extension** are options you can also find in your usual image texture node. Refer to [Blender's official documentation](https://docs.blender.org/manual/en/latest/render/shader_nodes/textures/image.html) for what they do.
+
 
 ## Extra Settings
 
