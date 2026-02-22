@@ -44,7 +44,6 @@ Your texture and animation data are Blender-native, so you won't lose them even 
 <summary>Can I break my Beantextures setup accidentally?</summary>
 
 - Probably don't rename node group instances after you're done with the setup, since a lot of Beantextures connector setup components rely on that. Node labels are okay to change, though. But honestly, I'd be surprised if you rename nodes you add at all.
-- Avoid re-generating nodes that you've used in a lot of places already **IF** if you use one or more links without image. This is because the connections will be nuked (known issue, see [#7](https://github.com/BeanwareHQ/beantextures/issues/7)).
 
 </details>
 
